@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>onlineshak | Exclusive Dating, Gaming &amp; VIP Offers</title>
+  <meta name="description" content="Connect with onlineshak in the USA for Betting With Me, Gaming With Me 18+, Adult Dating, Soft Dating, and Night &amp; Home Service offers." />
+  <meta name="keywords" content="onlineshak, USA, betting with me, gaming with me 18+, adult dating, soft dating, night and home service, reviews, contact" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Link Preview (Replace YOUR_PREVIEW_IMAGE_URL & YOUR_WEBSITE_URL) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="onlineshak | Exclusive Offers &amp; Connections" />
+  <meta property="og:description" content="Explore Betting With Me, Gaming With Me 18+, Adult Dating, Soft Dating, and Night &amp; Home Service with onlineshak." />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630/0f172a/ec4899?text=onlineshak+Exclusive+Offers" />
+  <meta property="og:url" content="https://example.com" />
+
+  <!-- Twitter Card Preview -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="onlineshak | Exclusive Offers &amp; Connections" />
+  <meta name="twitter:description" content="Explore Betting With Me, Gaming With Me 18+, Adult Dating, Soft Dating, and Night &amp; Home Service with onlineshak." />
+  <meta name="twitter:image" content="https://via.placeholder.com/1200x630/0f172a/ec4899?text=onlineshak+Exclusive+Offers" />
+
+  <style>
+    :root {
+      --bg-dark: #090b14;
+      --card-bg: rgba(20, 24, 42, 0.8);
+      --border-subtle: rgba(255, 255, 255, 0.1);
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent-pink: #ec4899;
+      --accent-purple: #8b5cf6;
+      --accent-cyan: #06b6d4;
+      --accent-gold: #f59e0b;
+      --accent-green: #10b981;
+      --accent-rose: #f43f5e;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(139, 92, 246, 0.22), transparent 35%),
+        radial-gradient(circle at 85% 20%, rgba(236, 72, 153, 0.2), transparent 35%),
+        radial-gradient(circle at 50% 90%, rgba(6, 182, 212, 0.14), transparent 40%),
+        var(--bg-dark);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body.modal-open { overflow: hidden; }
+
+    .top-offer-bar {
+      position: sticky; top: 0; z-index: 900;
+      background: rgba(9, 11, 20, 0.92); backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 10px 16px; text-align: center; font-weight: 700; font-size: 0.92rem; letter-spacing: 0.4px;
+    }
+
+    .top-offer-bar a { text-decoration: none; }
+
+    .dynamic-offer-text {
+      display: inline-block;
+      background: linear-gradient(90deg, #ff4d94, #a855f7, #06b6d4, #facc15, #ff4d94);
+      background-size: 300% 300%;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: gradientFlow 6s ease infinite; transition: opacity 0.4s ease;
+    }
+
+    @keyframes gradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container { width: 100%; max-width: 960px; margin: 0 auto; padding: 24px 16px 60px; }
+
+    .glass-card {
+      background: var(--card-bg); border: 1px solid var(--border-subtle);
+      border-radius: 20px; backdrop-filter: blur(14px);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    }
+
+    .profile-card { padding: 32px 24px; text-align: center; margin-bottom: 24px; position: relative; overflow: hidden; }
+    .profile-badge {
+      display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px;
+      border-radius: 999px; background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4); color: #6ee7b7;
+      font-size: 0.78rem; font-weight: 600; margin-bottom: 16px;
+    }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-green); box-shadow: 0 0 8px var(--accent-green); }
+    .avatar-ring {
+      width: 112px; height: 112px; margin: 0 auto 14px; padding: 4px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-pink), var(--accent-purple), var(--accent-cyan));
+    }
+    .avatar-inner {
+      width: 100%; height: 100%; border-radius: 50%; background: #14182a;
+      display: flex; align-items: center; justify-content: center; font-size: 2.2rem; font-weight: 800; color: #fff; overflow: hidden;
+    }
+    .avatar-inner img { width: 100%; height: 100%; object-fit: cover; }
+    .profile-name { font-size: 1.9rem; font-weight: 800; letter-spacing: -0.3px; margin-bottom: 4px; }
+    .profile-handle { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 14px; }
+    .profile-bio { max-width: 660px; margin: 0 auto 20px; color: #cbd5e1; font-size: 0.96rem; }
+
+    .profile-details-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+      max-width: 780px; margin: 0 auto 20px; text-align: left;
+    }
+    .detail-box {
+      background: rgba(255, 255, 255, 0.045); border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 12px; padding: 10px 12px;
+    }
+    .detail-label { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.6px; color: var(--text-muted); margin-bottom: 2px; }
+    .detail-value { font-size: 0.9rem; font-weight: 700; color: #f8fafc; }
+
+    .profile-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 20px; }
+    .tag { font-size: 0.8rem; padding: 5px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); color: #e2e8f0; }
+    .profile-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 480px; margin: 0 auto; padding-top: 16px; border-top: 1px solid var(--border-subtle); }
+    .stat-item strong { display: block; font-size: 1.15rem; color: #fff; }
+    .stat-item span { font-size: 0.78rem; color: var(--text-muted); }
+
+    .social-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 32px; }
+    .social-btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 11px 22px; border-radius: 14px;
+      text-decoration: none; color: #fff; font-weight: 600; font-size: 0.92rem;
+      background: rgba(255, 255, 255, 0.06); border: 1px solid var(--border-subtle);
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+    .social-btn:hover { transform: translateY(-2px); background: rgba(255, 255, 255, 0.12); }
+    .social-btn.telegram:hover { border-color: #38bdf8; }
+    .social-btn.tiktok:hover { border-color: #f43f5e; }
+    .social-btn.pinterest:hover { border-color: #e11d48; }
+
+    .section-title { text-align: center; font-size: 1.45rem; font-weight: 800; margin-bottom: 8px; }
+    .section-subtitle { text-align: center; color: var(--text-muted); font-size: 0.92rem; margin-bottom: 22px; }
+
+    .offers-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-bottom: 20px; }
+    .offer-card {
+      padding: 24px 20px; text-align: center;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .offer-card:hover { transform: translateY(-4px); }
+    .offer-card.betting { border-color: rgba(245, 158, 11, 0.45); box-shadow: 0 12px 30px rgba(245, 158, 11, 0.12); }
+    .offer-card.gaming { border-color: rgba(6, 182, 212, 0.45); box-shadow: 0 12px 30px rgba(6, 182, 212, 0.12); }
+    .offer-card.adult { border-color: rgba(236, 72, 153, 0.45); box-shadow: 0 12px 30px rgba(236, 72, 153, 0.12); }
+    .offer-card.soft { border-color: rgba(139, 92, 246, 0.45); box-shadow: 0 12px 30px rgba(139, 92, 246, 0.12); }
+
+    .night-service-card {
+      padding: 26px 24px; margin-bottom: 36px;
+      border: 1px solid rgba(244, 63, 94, 0.65);
+      background:
+        radial-gradient(circle at top right, rgba(244, 63, 94, 0.18), transparent 45%),
+        rgba(20, 24, 42, 0.88);
+      box-shadow: 0 16px 38px rgba(244, 63, 94, 0.16);
+      text-align: center;
+    }
+
+    .limited-badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      background: rgba(244, 63, 94, 0.22); border: 1px solid rgba(244, 63, 94, 0.6);
+      color: #fda4af; font-size: 0.76rem; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 10px;
+    }
+
+    .night-service-card h3 { font-size: 1.4rem; margin-bottom: 8px; color: #fff; }
+    .night-service-desc { max-width: 680px; margin: 0 auto 14px; font-size: 0.92rem; color: #cbd5e1; }
+
+    .ad-notice-pill {
+      display: inline-block; margin-bottom: 18px; padding: 6px 14px; border-radius: 10px;
+      background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fde68a; font-size: 0.82rem; font-weight: 600;
+    }
+
+    .service-rules-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0 auto 20px; text-align: left; }
+    .rule-item {
+      background: rgba(9, 11, 20, 0.55); border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px; padding: 12px 14px; font-size: 0.84rem; color: #e2e8f0;
+    }
+    .rule-item strong { display: block; color: #fda4af; margin-bottom: 3px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.4px; }
+
+    .service-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .service-actions .offer-btn { width: auto; min-width: 240px; padding: 12px 22px; }
+
+    .offer-icon { font-size: 2rem; margin-bottom: 10px; }
+    .offer-card h3 { font-size: 1.2rem; margin-bottom: 6px; }
+    .offer-card p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 18px; }
+
+    .offer-btn {
+      display: inline-block; width: 100%; padding: 11px 16px; border-radius: 12px;
+      text-decoration: none; font-weight: 700; font-size: 0.92rem; color: #fff;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .offer-btn:hover { opacity: 0.92; transform: scale(1.01); }
+    .offer-btn.betting { background: linear-gradient(90deg, #f59e0b, #eab308); color: #0f172a; }
+    .offer-btn.gaming { background: linear-gradient(90deg, #0ea5e9, #3b82f6); }
+    .offer-btn.adult { background: linear-gradient(90deg, #ec4899, #a855f7); }
+    .offer-btn.soft { background: linear-gradient(90deg, #8b5cf6, #06b6d4); }
+    .offer-btn.night { background: linear-gradient(90deg, #f43f5e, #ec4899); }
+    .offer-btn.contact-cta { background: linear-gradient(90deg, #0284c7, #38bdf8); }
+
+    .info-section { padding: 28px 24px; margin-bottom: 32px; }
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; }
+    .step-box { background: rgba(255, 255, 255, 0.04); border: 1px solid var(--border-subtle); border-radius: 14px; padding: 16px; }
+    .step-num { display: inline-block; width: 28px; height: 28px; line-height: 28px; text-align: center; border-radius: 50%; background: linear-gradient(135deg, var(--accent-pink), var(--accent-cyan)); font-weight: 800; font-size: 0.85rem; margin-bottom: 8px; }
+    .step-box h4 { font-size: 0.98rem; margin-bottom: 6px; }
+    .step-box p { font-size: 0.84rem; color: var(--text-muted); }
+
+    .contact-section, .reviews-section { padding: 28px 24px; margin-bottom: 32px; }
+    .direct-email-pill {
+      display: inline-block;
+      margin: 0 auto 18px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #7dd3fc;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .email-pill-wrap { text-align: center; }
+
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 0.85rem; color: #cbd5e1; margin-bottom: 6px; font-weight: 600; }
+    .form-control {
+      width: 100%; padding: 12px 14px; border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(9, 11, 20, 0.65); color: #fff; font-size: 0.94rem; outline: none;
+    }
+    .form-control:focus { border-color: var(--accent-cyan); }
+    textarea.form-control { min-height: 110px; resize: vertical; }
+    .submit-btn {
+      width: 100%; padding: 13px 20px; border: none; border-radius: 12px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-pink));
+      color: #fff; font-weight: 700; font-size: 0.98rem; cursor: pointer;
+    }
+    .form-status { margin-top: 12px; font-size: 0.88rem; text-align: center; min-height: 20px; }
+
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 26px; }
+    .review-card {
+      background: rgba(255, 255, 255, 0.045); border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    }
+    .review-stars { color: #fbbf24; font-size: 0.95rem; letter-spacing: 1px; }
+    .review-text { font-size: 0.86rem; color: #e2e8f0; line-height: 1.5; }
+    .review-author { font-size: 0.8rem; font-weight: 700; color: #38bdf8; }
+
+    .leave-review-box { border-top: 1px solid var(--border-subtle); padding-top: 22px; margin-top: 8px; }
+    .leave-review-box h3 { text-align: center; font-size: 1.15rem; margin-bottom: 14px; }
+    .review-form-row { display: grid; grid-template-columns: 1fr 180px; gap: 12px; }
+
+    .footer-cta { text-align: center; padding: 32px 20px; }
+    .footer-cta h2 {
+      font-size: 1.5rem; margin-bottom: 8px;
+      background: linear-gradient(90deg, #38bdf8, #ec4899);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .footer-cta p { color: var(--text-muted); font-size: 0.92rem; max-width: 520px; margin: 0 auto 20px; }
+    .bell-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 26px; border: none; border-radius: 999px;
+      background: linear-gradient(90deg, #ec4899, #8b5cf6);
+      color: #fff; font-weight: 700; font-size: 0.95rem; cursor: pointer;
+      box-shadow: 0 10px 25px rgba(236, 72, 153, 0.3);
+    }
+    .bell-btn.active { background: linear-gradient(90deg, #10b981, #06b6d4); }
+    .copyright { text-align: center; font-size: 0.78rem; color: #64748b; margin-top: 24px; }
+
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 1000;
+      background: rgba(5, 7, 14, 0.9); backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: center; padding: 14px;
+    }
+    .modal-overlay.hidden { display: none; }
+
+    .age-modal { max-width: 380px; width: 100%; padding: 26px 22px; text-align: center; }
+    .age-badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(239, 68, 68, 0.18); border: 1px solid rgba(239, 68, 68, 0.5);
+      color: #fca5a5; font-weight: 800; font-size: 0.85rem; margin-bottom: 12px;
+    }
+    .age-modal h2 { font-size: 1.4rem; margin-bottom: 10px; }
+    .age-modal p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 22px; }
+    .modal-actions { display: flex; gap: 12px; }
+    .btn-confirm, .btn-exit {
+      flex: 1; padding: 12px; border-radius: 12px; font-weight: 700; font-size: 0.92rem; cursor: pointer; border: none;
+    }
+    .btn-confirm { background: linear-gradient(90deg, var(--accent-pink), var(--accent-purple)); color: #fff; }
+    .btn-exit { background: rgba(255, 255, 255, 0.08); color: #cbd5e1; border: 1px solid var(--border-subtle); }
+
+    /* Smaller, Compact & Fully Responsive Persistent Preview Window */
+    .impression-window {
+      width: min(320px, 88vw);
+      max-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: 16px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid rgba(6, 182, 212, 0.65);
+      box-shadow: 0 0 32px rgba(6, 182, 212, 0.28);
+      background: #0f1324;
+    }
+    .impression-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 12px; background: rgba(9, 11, 20, 0.95); border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .impression-live-badge {
+      padding: 2px 9px; border-radius: 999px; background: rgba(236, 72, 153, 0.92); color: #fff; font-size: 0.68rem; font-weight: 700;
+    }
+    .close-impression {
+      background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff; width: 26px; height: 26px; border-radius: 50%; cursor: pointer; font-weight: 700; font-size: 0.8rem;
+    }
+    .close-impression:hover { background: rgba(239, 68, 68, 0.85); }
+    .impression-preview-media {
+      width: 100%;
+      height: min(260px, 42vh);
+      background: #14182a;
+      overflow: hidden;
+    }
+    .impression-preview-media iframe { width: 100%; height: 100%; border: none; pointer-events: auto; }
+    .impression-body { padding: 10px 12px 12px; text-align: center; background: rgba(9, 11, 20, 0.92); border-top: 1px solid rgba(255, 255, 255, 0.08); }
+    .impression-cta-bar {
+      display: inline-block; width: 100%; padding: 8px 12px; border-radius: 10px; text-decoration: none;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-pink)); color: #fff; font-size: 0.82rem; font-weight: 700;
+    }
+    .persistent-note { display: block; margin-top: 5px; font-size: 0.7rem; color: #94a3b8; }
+
+    @media (max-width: 720px) {
+      .profile-details-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-rules-list, .reviews-grid { grid-template-columns: 1fr; }
+      .review-form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .offers-grid, .steps-grid { grid-template-columns: 1fr; }
+      .profile-name { font-size: 1.55rem; }
+      .social-btn { padding: 10px 16px; font-size: 0.86rem; }
+      .service-actions .offer-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body class="modal-open">
+
+  <!-- STEP 1: 18+ Age Verification Gate -->
+  <div id="ageGateModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="ageGateTitle">
+    <div class="glass-card age-modal">
+      <span class="age-badge">18+ ONLY</span>
+      <h2 id="ageGateTitle">Age Verification Required</h2>
+      <p>This website contains Betting With Me, Gaming With Me 18+, Adult Dating, Soft Dating, and Night &amp; Home Service offers. Please confirm you are at least 18 years old to continue.</p>
+      <div class="modal-actions">
+        <button id="confirm18Btn" class="btn-confirm">Yes, I am 18+</button>
+        <button id="exitBtn" class="btn-exit">Exit</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 2: Compact, Responsive Persistent Preview Window -->
+  <div id="impressionModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Featured Offer Preview">
+    <div class="impression-window">
+      <div class="impression-header">
+        <span class="impression-live-badge">🔥 LIVE PREVIEW</span>
+        <button id="closeImpressionBtn" class="close-impression" title="Close &amp; Enter Website">✕</button>
+      </div>
+      <div class="impression-preview-media">
+        <iframe id="impressionIframe" title="Featured Offer Live Preview" referrerpolicy="no-referrer"></iframe>
+      </div>
+      <div class="impression-body">
+        <a id="impressionLink" href="https://auctionr.org/4/4bc5e02ff4378f839dd106cc8ade05ea" target="_blank" rel="noopener noreferrer" class="impression-cta-bar">Open Directly in New Tab →</a>
+        <span class="persistent-note">Tap <strong>✕</strong> anytime to close and browse the full website.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. Dynamic Top Offer Banner -->
+  <div class="top-offer-bar">
+    <a id="topOfferLink" href="https://wwp.giriucat.com/redirect-zone/e8adf6e6" target="_blank" rel="noopener noreferrer">
+      <span id="dynamicOfferText" class="dynamic-offer-text">🔥 BETTING WITH ME &amp; GAMING WITH ME 18+ LIVE NOW!</span>
+    </a>
+  </div>
+
+  <main class="container">
+    <!-- 2. Detailed Profile Section -->
+    <section class="glass-card profile-card" aria-label="Profile">
+      <div class="profile-badge">
+        <span class="status-dot"></span> Online &bull; Verified Creator
+      </div>
+      <div class="avatar-ring">
+        <div class="avatar-inner" id="profileAvatar">OS</div>
+      </div>
+      <h1 class="profile-name">onlineshak</h1>
+      <div class="profile-handle">@onlineshak147 &bull; USA</div>
+      <p class="profile-bio">
+        Welcome to the official hub of <strong>onlineshak</strong>! I'm friendly, outgoing, and always excited to connect with new people. Explore my personal details and join me for Betting With Me, Gaming With Me 18+, Adult Dating, Soft Dating, and exclusive Night &amp; Home Service.
+      </p>
+
+      <div class="profile-details-grid" aria-label="Personal Details">
+        <div class="detail-box"><span class="detail-label">Height</span><span class="detail-value" id="detailHeight">5'7" (170 cm)</span></div>
+        <div class="detail-box"><span class="detail-label">Skin Tone / Color</span><span class="detail-value" id="detailSkinColor">Fair / Warm</span></div>
+        <div class="detail-box"><span class="detail-label">Hair Color</span><span class="detail-value" id="detailHairColor">Dark Black</span></div>
+        <div class="detail-box"><span class="detail-label">Eye Color</span><span class="detail-value" id="detailEyeColor">Dark Brown</span></div>
+        <div class="detail-box"><span class="detail-label">Body Type</span><span class="detail-value" id="detailBodyType">Athletic / Fit</span></div>
+        <div class="detail-box"><span class="detail-label">Age</span><span class="detail-value" id="detailAge">24 Years</span></div>
+        <div class="detail-box"><span class="detail-label">Location</span><span class="detail-value" id="detailLocation">USA</span></div>
+        <div class="detail-box"><span class="detail-label">Language</span><span class="detail-value" id="detailLanguages">English</span></div>
+      </div>
+
+      <div class="profile-tags">
+        <span class="tag">#BettingWithMe</span>
+        <span class="tag">#GamingWithMe18+</span>
+        <span class="tag">#AdultDating</span>
+        <span class="tag">#SoftDating</span>
+        <span class="tag">#NightAndHomeService</span>
+      </div>
+      <div class="profile-stats">
+        <div class="stat-item"><strong>5</strong><span>Offers</span></div>
+        <div class="stat-item"><strong>18+</strong><span>Verified</span></div>
+        <div class="stat-item"><strong>2 Days/Mo</strong><span>Home Service</span></div>
+      </div>
+    </section>
+
+    <!-- 3. Social Media Bar -->
+    <nav class="social-bar" aria-label="Social Media Links">
+      <a id="linkTelegram" href="https://t.me/onlineshak147" target="_blank" rel="noopener noreferrer" class="social-btn telegram">✈️ Telegram</a>
+      <a id="linkTiktok" href="https://www.tiktok.com/@onlineshak147" target="_blank" rel="noopener noreferrer" class="social-btn tiktok">🎵 TikTok</a>
+      <a id="linkPinterest" href="https://www.pinterest.com/onlineshak147" target="_blank" rel="noopener noreferrer" class="social-btn pinterest">📌 Pinterest</a>
+    </nav>
+
+    <!-- 4. Offer Categories Grid -->
+    <section aria-label="Offer Categories">
+      <h2 class="section-title">Explore Exclusive Offers</h2>
+      <p class="section-subtitle">Choose your favorite experience below and tap to connect with me instantly.</p>
+      <div class="offers-grid">
+        <article class="glass-card offer-card betting">
+          <div>
+            <div class="offer-icon">🎲</div>
+            <h3>Betting With Me</h3>
+            <p>Join my VIP betting picks, daily live odds, and exclusive bonus rooms with fast access.</p>
+          </div>
+          <a id="linkBetting" href="https://data527.click/4cb78234170237c106de/9a4f57418b/?placementName=SAX" target="_blank" rel="noopener noreferrer" class="offer-btn betting">Claim Bonus →</a>
+        </article>
+
+        <article class="glass-card offer-card gaming">
+          <div>
+            <div class="offer-icon">🎮</div>
+            <h3>Gaming With Me 18+</h3>
+            <p>Jump into live 18+ gaming sessions, private lobbies, and exclusive player rewards.</p>
+          </div>
+          <a id="linkGaming" href="https://bagbige.htlgr.com/p/r2e2O" target="_blank" rel="noopener noreferrer" class="offer-btn gaming">Play With Me →</a>
+        </article>
+
+        <article class="glass-card offer-card adult">
+          <div>
+            <div class="offer-icon">❤️‍🔥</div>
+            <h3>Adult Dating (18+)</h3>
+            <p>Private matches, bold conversations, and verified 18+ adult dating connections worldwide.</p>
+          </div>
+          <a id="linkAdultDating" href="https://bagbige.htlgr.com/p/uqh9I" target="_blank" rel="noopener noreferrer" class="offer-btn adult">Join Now →</a>
+        </article>
+
+        <article class="glass-card offer-card soft">
+          <div>
+            <div class="offer-icon">💬</div>
+            <h3>Soft Dating &amp; Chill</h3>
+            <p>Warm, relaxed chats, sweet friendships, and easygoing social dating at your own pace.</p>
+          </div>
+          <a id="linkSoftDating" href="https://auctionr.org/4/4bc5e02ff4378f839dd106cc8ade05ea" target="_blank" rel="noopener noreferrer" class="offer-btn soft">Connect Now →</a>
+        </article>
+      </div>
+
+      <!-- Night & Home Service -->
+      <article class="glass-card night-service-card" aria-label="Night and Home Service Offer">
+        <span class="limited-badge">Limited Availability &bull; Only 2 Days Per Month</span>
+        <h3>🌙 Night &amp; Home Service</h3>
+        <p class="night-service-desc">
+          Exclusive private booking available strictly on my workplace off-days. Please complete the registration and verification on my <strong>personal website</strong> first, then contact me using the <strong>Contact Form below</strong>.
+        </p>
+
+        <div class="ad-notice-pill">
+          *** Please note: Kindly pass through one short ad to proceed to the registration page. ***
+        </div>
+
+        <div class="service-rules-list">
+          <div class="rule-item">
+            <strong>1. Complete Registration First</strong>
+            Registration is mandatory—visit my <strong>personal website</strong> and finish your verification step first.
+          </div>
+          <div class="rule-item">
+            <strong>2. Use the Contact Form Below</strong>
+            After completing registration above, reach out through the <strong>Contact Form below</strong> to confirm your booking slot.
+          </div>
+          <div class="rule-item">
+            <strong>3. Monthly Schedule</strong>
+            Available only <strong>2 days every month</strong> on my off-days: the <strong>First Sunday</strong> and <strong>Last Sunday</strong> of each month.
+          </div>
+        </div>
+
+        <div class="service-actions">
+          <a id="linkNightHomeRegister" href="https://data527.click/4cb78234170237c106de/9a4f57418b/?placementName=SAX" target="_blank" rel="noopener noreferrer" class="offer-btn night">1. Register &amp; Verify on Website →</a>
+          <a href="#contactSection" class="offer-btn contact-cta">2. Go to Contact Form Below ↓</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- 5. How to Connect -->
+    <section class="glass-card info-section" aria-label="How to Connect">
+      <h2 class="section-title">How to Connect with Offers</h2>
+      <p class="section-subtitle">Getting started takes less than a minute. Follow these simple steps for the best experience:</p>
+      <div class="steps-grid">
+        <div class="step-box">
+          <span class="step-num">1</span>
+          <h4>Select a Category</h4>
+          <p>Pick between Betting With Me, Gaming With Me 18+, Adult Dating, Soft Dating, or Night &amp; Home Service.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">2</span>
+          <h4>Register &amp; Verify</h4>
+          <p>Complete registration on my personal website (passing one short ad when prompted) before reaching out.</p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">3</span>
+          <h4>Contact &amp; Follow</h4>
+          <p>Send a message through the Contact Form below and follow my socials for fresh daily links.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Form (Connected to Onlineshak@gmail.com) -->
+    <section id="contactSection" class="glass-card contact-section" aria-label="Contact Me">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-subtitle">Completed your registration? Send a message directly to my Gmail using the form below.</p>
+      <div class="email-pill-wrap">
+        <a id="directEmailLink" href="mailto:Onlineshak@gmail.com" class="direct-email-pill">✉️ Onlineshak@gmail.com</a>
+      </div>
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="senderName">Your Name</label>
+          <input type="text" id="senderName" name="name" class="form-control" placeholder="Enter your name" required />
+        </div>
+        <div class="form-group">
+          <label for="senderEmail">Your Email</label>
+          <input type="email" id="senderEmail" name="email" class="form-control" placeholder="Enter your email address" required />
+        </div>
+        <div class="form-group">
+          <label for="senderMessage">Message</label>
+          <textarea id="senderMessage" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message to Gmail</button>
+        <div id="formStatus" class="form-status"></div>
+      </form>
+    </section>
+
+    <!-- 7. Customer Reviews & Submit Review Form -->
+    <section id="reviewsSection" class="glass-card reviews-section" aria-label="Customer Reviews">
+      <h2 class="section-title">Customer Reviews</h2>
+      <p class="section-subtitle">See what others say about connecting with onlineshak—and share your own experience!</p>
+
+      <div id="reviewsGrid" class="reviews-grid"></div>
+
+      <div class="leave-review-box">
+        <h3>Leave a Review</h3>
+        <form id="reviewForm">
+          <div class="review-form-row">
+            <div class="form-group">
+              <label for="reviewerName">Your Name</label>
+              <input type="text" id="reviewerName" class="form-control" placeholder="e.g., Alex M." required />
+            </div>
+            <div class="form-group">
+              <label for="reviewerRating">Rating</label>
+              <select id="reviewerRating" class="form-control" required>
+                <option value="5">★★★★★ (5/5)</option>
+                <option value="4">★★★★☆ (4/5)</option>
+                <option value="3">★★★☆☆ (3/5)</option>
+                <option value="2">★★☆☆☆ (2/5)</option>
+                <option value="1">★☆☆☆☆ (1/5)</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="reviewerText">Your Review</label>
+            <textarea id="reviewerText" class="form-control" placeholder="Share your experience..." required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Submit Review</button>
+          <div id="reviewStatus" class="form-status"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8. Thank You & Follow/Bell CTA -->
+    <footer class="glass-card footer-cta">
+      <h2>Thank You for Visiting!</h2>
+      <p>Your support means a lot. Want instant alerts on new offers, exclusive drops, and First/Last Sunday slots? Hit Follow and turn on the Bell notification!</p>
+      <button id="bellBtn" class="bell-btn" type="button">🔔 Follow &amp; Turn On Bell</button>
+      <div class="copyright">
+        &copy; <span id="year"></span> onlineshak. All rights reserved. &bull; 18+ Responsible Content
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const SITE_CONFIG = {
+      contactEmail: "Onlineshak@gmail.com",
+      profileImageUrl: "",
+      profileDetails: {
+        height: "5'7\" (170 cm)",
+        skinColor: "Fair / Warm",
+        hairColor: "Dark Black",
+        eyeColor: "Dark Brown",
+        bodyType: "Athletic / Fit",
+        age: "24 Years",
+        location: "USA",
+        languages: "English"
+      },
+      featuredOfferUrl: "https://auctionr.org/4/4bc5e02ff4378f839dd106cc8ade05ea",
+      mixedGamingUrl: "https://wwp.giriucat.com/redirect-zone/e8adf6e6",
+
+      telegramUrl: "https://t.me/onlineshak147",
+      tiktokUrl: "https://www.tiktok.com/@onlineshak147",
+      pinterestUrl: "https://www.pinterest.com/onlineshak147",
+
+      bettingUrl: "https://data527.click/4cb78234170237c106de/9a4f57418b/?placementName=SAX",
+      gamingUrl: "https://bagbige.htlgr.com/p/r2e2O",
+      adultDatingUrl: "https://bagbige.htlgr.com/p/uqh9I",
+      softDatingUrl: "https://auctionr.org/4/4bc5e02ff4378f839dd106cc8ade05ea",
+      nightHomeRegisterUrl: "https://data527.click/4cb78234170237c106de/9a4f57418b/?placementName=SAX",
+
+      topOffers: [
+        "🔥 BETTING WITH ME & GAMING WITH ME 18+ LIVE NOW!",
+        "❤️ ADULT DATING (18+) & SOFT DATING CHILL!",
+        "🌙 NIGHT & HOME SERVICE — 1ST & LAST SUNDAY ONLY!"
+      ]
+    };
+
+    const d = SITE_CONFIG.profileDetails;
+    document.getElementById("detailHeight").textContent = d.height;
+    document.getElementById("detailSkinColor").textContent = d.skinColor;
+    document.getElementById("detailHairColor").textContent = d.hairColor;
+    document.getElementById("detailEyeColor").textContent = d.eyeColor;
+    document.getElementById("detailBodyType").textContent = d.bodyType;
+    document.getElementById("detailAge").textContent = d.age;
+    document.getElementById("detailLocation").textContent = d.location;
+    document.getElementById("detailLanguages").textContent = d.languages;
+
+    const impressionLink = document.getElementById("impressionLink");
+    const impressionIframe = document.getElementById("impressionIframe");
+    impressionLink.href = SITE_CONFIG.featuredOfferUrl;
+    document.getElementById("topOfferLink").href = SITE_CONFIG.mixedGamingUrl;
+    document.getElementById("directEmailLink").href = `mailto:${SITE_CONFIG.contactEmail}`;
+    document.getElementById("directEmailLink").textContent = `✉️ ${SITE_CONFIG.contactEmail}`;
+
+    document.getElementById("linkTelegram").href = SITE_CONFIG.telegramUrl;
+    document.getElementById("linkTiktok").href = SITE_CONFIG.tiktokUrl;
+    document.getElementById("linkPinterest").href = SITE_CONFIG.pinterestUrl;
+    document.getElementById("linkBetting").href = SITE_CONFIG.bettingUrl;
+    document.getElementById("linkGaming").href = SITE_CONFIG.gamingUrl;
+    document.getElementById("linkAdultDating").href = SITE_CONFIG.adultDatingUrl;
+    document.getElementById("linkSoftDating").href = SITE_CONFIG.softDatingUrl;
+    document.getElementById("linkNightHomeRegister").href = SITE_CONFIG.nightHomeRegisterUrl;
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    if (SITE_CONFIG.profileImageUrl) {
+      document.getElementById("profileAvatar").innerHTML =
+        `<img src="${SITE_CONFIG.profileImageUrl}" alt="onlineshak profile photo" />`;
+    }
+
+    let offerIndex = 0;
+    const offerTextEl = document.getElementById("dynamicOfferText");
+    setInterval(() => {
+      offerTextEl.style.opacity = "0";
+      setTimeout(() => {
+        offerIndex = (offerIndex + 1) % SITE_CONFIG.topOffers.length;
+        offerTextEl.textContent = SITE_CONFIG.topOffers[offerIndex];
+        offerTextEl.style.opacity = "1";
+      }, 350);
+    }, 4000);
+
+    const ageGateModal = document.getElementById("ageGateModal");
+    const impressionModal = document.getElementById("impressionModal");
+    const confirm18Btn = document.getElementById("confirm18Btn");
+    const exitBtn = document.getElementById("exitBtn");
+    const closeImpressionBtn = document.getElementById("closeImpressionBtn");
+
+    function openMainSite() {
+      impressionModal.classList.add("hidden");
+      impressionIframe.src = "";
+      document.body.classList.remove("modal-open");
+    }
+
+    confirm18Btn.addEventListener("click", () => {
+      ageGateModal.classList.add("hidden");
+      impressionIframe.src = SITE_CONFIG.featuredOfferUrl;
+      impressionModal.classList.remove("hidden");
+    });
+
+    exitBtn.addEventListener("click", () => {
+      ageGateModal.classList.add("hidden");
+      document.body.classList.remove("modal-open");
+    });
+    closeImpressionBtn.addEventListener("click", openMainSite);
+
+    // Contact Form -> Opens visitor's email app directly to Onlineshak@gmail.com
+    const contactForm = document.getElementById("contactForm");
+    const formStatus = document.getElementById("formStatus");
+    contactForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("senderName").value.trim();
+      const email = document.getElementById("senderEmail").value.trim();
+      const message = document.getElementById("senderMessage").value.trim();
+
+      const subject = encodeURIComponent(`New Message from ${name} via onlineshak`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+      window.location.href = `mailto:${SITE_CONFIG.contactEmail}?subject=${subject}&body=${body}`;
+
+      formStatus.style.color = "#34d399";
+      formStatus.textContent = `Opening your email app to send to ${SITE_CONFIG.contactEmail}…`;
+    });
+
+    const defaultReviews = [
+      {
+        name: "Marcus D.",
+        rating: 5,
+        text: "Super smooth process! Completed the verification step, reached out via the contact form, and got a quick, friendly reply."
+      },
+      {
+        name: "Ryan T.",
+        rating: 5,
+        text: "Gaming With Me 18+ and the Betting picks are awesome. Everything is organized cleanly and works great on mobile."
+      },
+      {
+        name: "Chris K.",
+        rating: 4,
+        text: "Easygoing vibes and verified links. Definitely recommend following for the First and Last Sunday updates!"
+      }
+    ];
+
+    const STORAGE_KEY = "onlineshak_reviews_v1";
+    function loadReviews() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        return Array.isArray(saved) && saved.length ? saved : defaultReviews;
+      } catch {
+        return defaultReviews;
+      }
+    }
+
+    function renderReviews() {
+      const grid = document.getElementById("reviewsGrid");
+      const reviews = loadReviews();
+      grid.innerHTML = "";
+      reviews.forEach((r) => {
+        const card = document.createElement("article");
+        card.className = "review-card";
+        const stars = "★".repeat(r.rating) + "☆".repeat(5 - r.rating);
+
+        const starsEl = document.createElement("div");
+        starsEl.className = "review-stars";
+        starsEl.textContent = stars;
+
+        const textEl = document.createElement("p");
+        textEl.className = "review-text";
+        textEl.textContent = `"${r.text}"`;
+
+        const authorEl = document.createElement("div");
+        authorEl.className = "review-author";
+        authorEl.textContent = `— ${r.name}`;
+
+        card.appendChild(starsEl);
+        card.appendChild(textEl);
+        card.appendChild(authorEl);
+        grid.appendChild(card);
+      });
+    }
+
+    renderReviews();
+
+    const reviewForm = document.getElementById("reviewForm");
+    const reviewStatus = document.getElementById("reviewStatus");
+    reviewForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("reviewerName").value.trim();
+      const rating = parseInt(document.getElementById("reviewerRating").value, 10) || 5;
+      const text = document.getElementById("reviewerText").value.trim();
+      if (!name || !text) return;
+
+      const updated = [{ name, rating, text }, ...loadReviews()];
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
+      } catch {}
+      renderReviews();
+      reviewForm.reset();
+      reviewStatus.style.color = "#34d399";
+      reviewStatus.textContent = "Thank you! Your review has been posted.";
+    });
+
+    const bellBtn = document.getElementById("bellBtn");
+    let subscribed = false;
+    bellBtn.addEventListener("click", () => {
+      subscribed = !subscribed;
+      bellBtn.classList.toggle("active", subscribed);
+      bellBtn.textContent = subscribed
+        ? "✅ Following & Bell Alerts On!"
+        : "🔔 Follow & Turn On Bell";
+    });
+  </script>
+
+  <!-- Social Bar Code -->
+  <script data-cfasync="false" src="https://brijmohan.org/14/c446a61c9c314d3091c5b9524a7c98b4"></script>
+</body>
+</html>
